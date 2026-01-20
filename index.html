@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Website</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <div>
+          <h1>Blog Website</h1>
+          <p class="subtitle">
+            A modern blog built with HTML, CSS & JavaScript
+          </p>
+        </div>
+
+        <div class="controls">
+          <input id="search" placeholder="Search posts..." />
+          <button class="theme-toggle" onclick="toggleTheme()">
+            <span class="icon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <h2>Insights, Tutorials & Web Knowledge</h2>
+        <p>
+          Explore articles on web development, productivity, and modern
+          JavaScript practices.
+        </p>
+      </div>
+    </section>
+
+    <!-- BLOG POSTS -->
+    <main class="container posts">
+      <div class="post-card searchable">
+        <h3><a href="posts/post1.html">Future of Web Development</a></h3>
+        <p>AI, Web3, and frameworks shaping the next generation of the web.</p>
+      </div>
+
+      <div class="post-card searchable">
+        <h3><a href="posts/post2.html">Healthy Work Habits</a></h3>
+        <p>Build productivity while protecting your mental well-being.</p>
+      </div>
+
+      <div class="post-card searchable">
+        <h3><a href="posts/post3.html">JavaScript Tips</a></h3>
+        <p>Write cleaner, faster, and scalable JavaScript code.</p>
+      </div>
+
+      <div class="post-card searchable">
+        <h3><a href="posts/post4.html">CSS Tricks for Modern UI</a></h3>
+        <p>Flexbox, Grid, animations, and responsive layouts.</p>
+      </div>
+
+      <div class="post-card searchable">
+        <h3>
+          <a href="posts/post5.html">Frontend Performance Optimization</a>
+        </h3>
+        <p>Lazy loading, code splitting, and speed techniques.</p>
+      </div>
+
+      <div class="post-card searchable">
+        <h3>
+          <a href="posts/post6.html">Learning Web Development as a Student</a>
+        </h3>
+        <p>A complete roadmap from beginner to advanced.</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Blog Website • Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

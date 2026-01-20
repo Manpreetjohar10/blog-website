@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning Web Development as a Student</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+
+  <body onload="countView('post6')">
+    <a href="../index.html" class="back-btn">← Back</a>
+
+    <article>
+      <h2>Learning Web Development as a Student</h2>
+      <div class="tags">
+        <span>#Student</span>
+        <span>#WebDev</span>
+        <span>#Learning</span>
+      </div>
+
+      <div class="badges">
+        <span class="badge">👁 <span id="views-post6"></span></span>
+        <span class="badge">❤️ <span id="like-post6"></span></span>
+      </div>
+
+      <p>
+        Students can master web development by learning HTML, CSS, JavaScript,
+        and building real projects.
+      </p>
+
+      <iframe
+        width="100%"
+        height="315"
+        src="https://www.youtube.com/embed/Zftx68K-1D4"
+        allowfullscreen
+      ></iframe>
+
+      <button onclick="likePost('post6')">
+        ❤️ Like (<span id="like-post6"></span>)
+      </button>
+
+      <section>
+        <h3>Comments</h3>
+
+        <form onsubmit="addComment(event, 'post6')">
+          <input placeholder="Name" required />
+          <textarea placeholder="Comment" required></textarea>
+          <input placeholder="Admin Password (optional)" />
+          <button>Post</button>
+        </form>
+
+        <div id="post6"></div>
+      </section>
+    </article>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

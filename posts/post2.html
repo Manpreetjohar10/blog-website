@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Healthy Work Habits</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body onload="countView('post2')">
+    <a href="../index.html" class="back-btn">← Back</a>
+    <article>
+      <h2>Healthy Work Habits</h2>
+      <div class="tags">
+        <span>#Work</span>
+        <span>#Life</span>
+        <span>#Balance</span>
+      </div>
+
+      <div class="badges">
+        <span class="badge">👁 <span id="views-post2"></span></span>
+        <span class="badge">❤️ <span id="like-post2"></span></span>
+      </div>
+
+      <p>Work-life balance tips.</p>
+
+      <iframe
+        width="100%"
+        height="315"
+        src="https://www.youtube.com/embed/hnpQrMqDoqE"
+        allowfullscreen
+      ></iframe>
+
+      <button onclick="likePost('post2')">
+        ❤️ Like (<span id="like-post2"></span>)
+      </button>
+
+      <section>
+        <h3>Comments</h3>
+        <form onsubmit="addComment(event, 'post2')">
+          <input placeholder="Name" required />
+          <textarea placeholder="Comment" required></textarea>
+          <input placeholder="Admin Password (optional)" />
+          <button>Post</button>
+        </form>
+        <div id="post2"></div>
+      </section>
+    </article>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

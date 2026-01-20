@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frontend Performance Optimization</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body onload="countView('post5')">
+
+<a href="../index.html" class="back-btn">← Back</a>
+
+
+<article>
+<h2>Frontend Performance Optimization</h2>
+<div class="tags">
+  <span>#Performance</span>
+  <span>#Frontend</span>
+  <span>#Optimization</span>
+</div>
+
+<div class="badges">
+  <span class="badge">👁 <span id="views-post5"></span></span>
+  <span class="badge">❤️ <span id="like-post5"></span></span>
+</div>
+
+
+<p>
+Optimizing performance improves user experience and SEO.
+Lazy loading and code splitting are key techniques.
+</p>
+
+<iframe width="100%" height="315"
+src="https://www.youtube.com/embed/0fONene3OIA"
+allowfullscreen></iframe>
+
+<button onclick="likePost('post5')">
+❤️ Like (<span id="like-post5"></span>)
+</button>
+
+<section>
+<h3>Comments</h3>
+
+<form onsubmit="addComment(event,'post5')">
+<input placeholder="Name" required>
+<textarea placeholder="Comment" required></textarea>
+<input placeholder="Admin Password (optional)">
+<button>Post</button>
+</form>
+
+<div id="post5"></div>
+</section>
+</article>
+
+<script src="../script.js"></script>
+</body>
+</html>
